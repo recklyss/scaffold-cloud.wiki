@@ -1,2 +1,2 @@
-ScaffoldCloud: A scaffold for SpringCloud. 
+## ScaffoldCloud: A scaffold for SpringCloud. 
 
