@@ -1,1 +1,2 @@
-Welcome to the scaffold-cloud wiki!
+ScaffoldCloud: A scaffold for SpringCloud. 
+
